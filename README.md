@@ -32,6 +32,7 @@ This repository tracks the top **commercial SaaS platforms** and **open-source G
 - [☁️ SaaS / Hosted Platforms](#️-saas-hosted-platforms)
 - [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
 - [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
 - [🤝 How to Contribute](#-how-to-contribute)
 - [⚠️ Disclaimer](#️-disclaimer)
 
@@ -129,6 +130,17 @@ Sorted by GitHub star count (descending):
 ## ⭐ Star History
 
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Enterprise-Data-Architecture&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Enterprise-Data-Architecture&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for checking out **Awesome Enterprise Data Architecture**! 🙏 If you found this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it to customize for your team
+- 📢 **Sharing** it with fellow enterprise & data architects
+
+You can also support the maintenance of this project by buying me a coffee via **[GitHub Sponsors](https://github.com/sponsors/ishandutta2007)** ☕.
 
 ---
 
