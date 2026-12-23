@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palantir Foundry Enterprise Architecture (Ontology & Data Lineage)](https://palantir.com)**  
-
-  Enterprise data architecture and semantic modeling layer mapping organizational objects, cross-system data pipelines, end-to-end lineage graphs, and access governance into a live digital twin.
-
-
-
-- **[SAP LeanIX](https://leanix.net)**  
-
-  Leading SaaS Enterprise Architecture Management (EAM) platform providing automated application portfolio discovery, technology obsolescence tracking, cloud transformation roadmaps, and AI agent mapping.
-
-
-
-- **[Ardoq](https://ardoq.com)**  
-
-  Data-driven Enterprise Architecture platform utilizing a flexible graph database to model business capabilities, data flows, application dependencies, and automated stakeholder surveys.
-
-
-
-- **[Bizzdesign Horizzon](https://bizzdesign.com)**  
-
-  Collaborative enterprise architecture and strategic portfolio platform supporting ArchiMate, TOGAF, BPMN modeling, impact analysis, and investment prioritization.
-
-
-
-- **[OrbusInfinity (Orbus Software)](https://orbussoftware.com)**  
-
-  Cloud Enterprise Architecture suite tightly integrated with Microsoft 365, Visio, and Azure to govern application portfolios, data architectures, and sustainability/risk compliance.
-
-
-
-- **[MEGA HOPEX](https://mega.com)**  
-
-  Integrated Enterprise Architecture, IT portfolio, data governance, and GRC platform connecting business processes, data dictionaries, and system landscapes.
-
-
-
-- **[Sparx Systems Enterprise Architect](https://sparxsystems.com)**  
-
-  Comprehensive visual modeling and design tool supporting UML, ArchiMate, BPMN, SysML, and database schema engineering across large enterprise teams.
-
-
-
-- **[IcePanel](https://icepanel.io)**  
-
-  Collaborative C4 model architecture diagramming and documentation tool allowing engineering teams to zoom seamlessly from high-level system context down to containers and components.
-
-
-
-- **[Structurizr (Cloud & On-Premises Commercial)](https://structurizr.com)**  
-
-  C4 model tooling created by Simon Brown enabling teams to generate multiple synchronized architecture diagrams from a single text-based DSL model.
-
-
-
-- **[Lucidchart & Lucidscale](https://lucidchart.com)**  
-
-  Cloud visual collaboration and automated cloud architecture diagramming platform for mapping ERDs, data flows, AWS/GCP/Azure topologies, and enterprise blueprints.
+| Product | Description | Starting Pricing | Free Tier / Trial Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Palantir Foundry Enterprise Architecture](https://palantir.com)** | Enterprise data architecture and semantic modeling layer mapping organizational objects, cross-system data pipelines, end-to-end lineage graphs, and access governance into a live digital twin. | Starts ~$250,000/yr (typical enterprise deals $500K–$2M/yr) | No public free tier or self-serve trial; paid pilots (AIP Bootcamps) or G-Cloud formal trial frameworks upon request | Market Cap: ~$500B–$530B (Revenue: ~$4.48B FY25 / $7.28B TTM) |
+| **[SAP LeanIX](https://leanix.net)** | Leading SaaS Enterprise Architecture Management (EAM) platform providing automated application portfolio discovery, technology obsolescence tracking, cloud transformation roadmaps, and AI agent mapping. | Quote-based per application tracked (unlimited users) | No self-serve free tier; guided PoC / free trial available upon sales request | Market Cap: ~$230B–$250B (SAP SE Revenue: ~€36.8B / $42B+) |
+| **[Lucidchart & Lucidscale](https://lucidchart.com)** | Cloud visual collaboration and automated cloud architecture diagramming platform for mapping ERDs, data flows, AWS/GCP/Azure topologies, and enterprise blueprints. | Lucidchart Individual: $9/mo (annual) or Team: $10/user/mo (min 3); Lucidscale: ~$2,000+/yr | Lucidchart Free ($0): 3 editable docs, 60–75 shapes/doc, 100 basic templates | Valuation: ~$3B–$4.5B (Revenue: ~$145M+ ARR) |
+| **[Ardoq](https://ardoq.com)** | Data-driven Enterprise Architecture platform utilizing a flexible graph database to model business capabilities, data flows, application dependencies, and automated stakeholder surveys. | Quote-based per application managed (unlimited users; Quick Start & Full Platform) | No self-serve free trial; guided PoC / pilot available via sales or partners | Valuation: ~$300M–$336M (Revenue: ~$35M–$50M ARR) |
+| **[OrbusInfinity (Orbus Software)](https://orbussoftware.com)** | Cloud Enterprise Architecture suite tightly integrated with Microsoft 365, Visio, and Azure to govern application portfolios, data architectures, and sustainability/risk compliance. | Quote-based modular platform (pay per active author/manager; unlimited viewers) | No free tier or self-serve trial; custom demo walkthrough upon sales request | Valuation: ~$109M–$152M (Revenue: ~$25M–$27M ARR) |
+| **[Bizzdesign Horizzon](https://bizzdesign.com)** | Collaborative enterprise architecture and strategic portfolio platform supporting ArchiMate, TOGAF, BPMN modeling, impact analysis, and investment prioritization. | Starts ~€5,000+/yr for basic setups (role-based: Consume, Contribute, Design, Admin) | No self-serve free trial; custom live demos & guided PoCs upon sales request | Revenue: ~€110M (~$120M+ USD consolidated; private) |
+| **[MEGA HOPEX](https://mega.com)** | Integrated Enterprise Architecture, IT portfolio, data governance, and GRC platform connecting business processes, data dictionaries, and system landscapes. | Quote-based by module (EA, BPA, Data Governance, GRC) & user count | No self-serve free trial; custom product demo upon sales request | Revenue: ~$24M–$118M est. (private; acquired by Bizzdesign) |
+| **[Sparx Systems Enterprise Architect](https://sparxsystems.com)** | Comprehensive visual modeling and design tool supporting UML, ArchiMate, BPMN, SysML, and database schema engineering across large enterprise teams. | One-time perpetual: Professional $245, Corporate $320, Unified $535, Ultimate $750 USD | 30-day fully functional free trial (no credit card required; all editions) | Revenue: ~$4M–$8.3M est. (private) |
+| **[IcePanel](https://icepanel.io)** | Collaborative C4 model architecture diagramming and documentation tool allowing engineering teams to zoom seamlessly from high-level system context down to containers and components. | Growth: $40/editor/mo (annual) or $50/mo; Scale: $80/editor/mo (annual) | Free ($0): 1 editor, unlimited viewers, 100 model objects, unlimited diagrams, 2 tag groups, 1 flow/diagram | Valuation: ~$417K–$833K est. (Revenue: ~$278K–$440K ARR; $500K YC seed) |
+| **[Structurizr (Cloud & On-Premises Commercial)](https://structurizr.com)** | C4 model tooling created by Simon Brown enabling teams to generate multiple synchronized architecture diagrams from a single text-based DSL model. | Prebuilt server: £300/mo (1–20 users, annual), £600/mo (21–50 users) | Free if built from source (open-core; no prebuilt enterprise binaries or auth) | Bootstrapped / Unfunded (private, revenue undisclosed) |
 
 
 
