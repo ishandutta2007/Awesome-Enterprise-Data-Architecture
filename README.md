@@ -9,7 +9,7 @@
 <p>
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Architecture/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Data-Architecture?style=flat-square&color=gold" alt="GitHub Stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Architecture/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Enterprise-Data-Architecture?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Enterprise-Data-Architecture/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -63,66 +63,66 @@ The global Enterprise Architecture (EA) tools market is valued at approximately 
 
 ## 🛠️ Open-Source GitHub Projects
 
-Sorted by GitHub star count (descending):
+Sorted by GitHub Stars_Count (descending):
 
-- **[Excalidraw (`excalidraw/excalidraw`)](https://github.com/excalidraw/excalidraw)** [![GitHub stars](https://img.shields.io/github/stars/excalidraw/excalidraw?style=social&color=white)](https://github.com/excalidraw/excalidraw/stargazers)  
+- **[Excalidraw (`excalidraw/excalidraw`)](https://github.com/excalidraw/excalidraw)** [![GitHub_Stars](https://img.shields.io/github/stars/excalidraw/excalidraw?style=social&color=white)](https://github.com/excalidraw/excalidraw/stargazers)  
   Sleek, open-source virtual hand-drawn-style whiteboard with real-time end-to-end encrypted collaboration and Mermaid-to-Excalidraw conversion for rapid system design sessions.
 
-- **[Mermaid (`mermaid-js/mermaid`)](https://github.com/mermaid-js/mermaid)** [![GitHub stars](https://img.shields.io/github/stars/mermaid-js/mermaid?style=social&color=white)](https://github.com/mermaid-js/mermaid/stargazers)  
+- **[Mermaid (`mermaid-js/mermaid`)](https://github.com/mermaid-js/mermaid)** [![GitHub_Stars](https://img.shields.io/github/stars/mermaid-js/mermaid?style=social&color=white)](https://github.com/mermaid-js/mermaid/stargazers)  
   Ubiquitous open-source JavaScript diagramming and charting tool rendering flowcharts, ERDs, C4 diagrams, sequence flows, and architecture graphs natively inside GitHub, GitLab, and Notion Markdown.
 
-- **[Diagrams (`mingrammer/diagrams`)](https://github.com/mingrammer/diagrams)** [![GitHub stars](https://img.shields.io/github/stars/mingrammer/diagrams?style=social&color=white)](https://github.com/mingrammer/diagrams/stargazers)  
+- **[Diagrams (`mingrammer/diagrams`)](https://github.com/mingrammer/diagrams)** [![GitHub_Stars](https://img.shields.io/github/stars/mingrammer/diagrams?style=social&color=white)](https://github.com/mingrammer/diagrams/stargazers)  
   Popular open-source "Diagram as Code" Python library allowing cloud and data architects to prototype AWS, GCP, Azure, Kubernetes, and data-pipeline architectures in pure Python.
 
-- **[DrawDB (`drawdb-io/drawdb`)](https://github.com/drawdb-io/drawdb)** [![GitHub stars](https://img.shields.io/github/stars/drawdb-io/drawdb?style=social&color=white)](https://github.com/drawdb-io/drawdb/stargazers)  
+- **[DrawDB (`drawdb-io/drawdb`)](https://github.com/drawdb-io/drawdb)** [![GitHub_Stars](https://img.shields.io/github/stars/drawdb-io/drawdb?style=social&color=white)](https://github.com/drawdb-io/drawdb/stargazers)  
   Free, simple, and intuitive open-source database entity-relationship (DBER) diagram editor and SQL generator running directly in the browser.
 
-- **[Backstage (`backstage/backstage`)](https://github.com/backstage/backstage)** [![GitHub stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
+- **[Backstage (`backstage/backstage`)](https://github.com/backstage/backstage)** [![GitHub_Stars](https://img.shields.io/github/stars/backstage/backstage?style=social&color=white)](https://github.com/backstage/backstage/stargazers)  
   CNCF open-source Internal Developer Portal featuring a centralized Software Catalog (`catalog-info.yaml`) that maps microservices, APIs, data pipelines, ownership, and TechDocs.
 
-- **[D2 (`terrastruct/d2`)](https://github.com/terrastruct/d2)** [![GitHub stars](https://img.shields.io/github/stars/terrastruct/d2?style=social&color=white)](https://github.com/terrastruct/d2/stargazers)  
+- **[D2 (`terrastruct/d2`)](https://github.com/terrastruct/d2)** [![GitHub_Stars](https://img.shields.io/github/stars/terrastruct/d2?style=social&color=white)](https://github.com/terrastruct/d2/stargazers)  
   Modern, declarative open-source diagram scripting language written in Go that turns text definitions into crisp, cleanly routed software and data architecture diagrams.
 
-- **[NetBox (`netbox-community/netbox`)](https://github.com/netbox-community/netbox)** [![GitHub stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
+- **[NetBox (`netbox-community/netbox`)](https://github.com/netbox-community/netbox)** [![GitHub_Stars](https://img.shields.io/github/stars/netbox-community/netbox?style=social&color=white)](https://github.com/netbox-community/netbox/stargazers)  
   Industry-standard open-source Infrastructure Resource Modeling (IRM) and DCIM/IPAM source-of-truth platform documenting physical, virtual, and network architecture topologies.
 
-- **[OpenMetadata (`open-metadata/OpenMetadata`)](https://github.com/open-metadata/OpenMetadata)** [![GitHub stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
+- **[OpenMetadata (`open-metadata/OpenMetadata`)](https://github.com/open-metadata/OpenMetadata)** [![GitHub_Stars](https://img.shields.io/github/stars/open-metadata/OpenMetadata?style=social&color=white)](https://github.com/open-metadata/OpenMetadata/stargazers)  
   Unified open-source enterprise data catalog and architecture metadata graph providing automated column-level data lineage, schema evolution tracking, and glossary governance.
 
-- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
+- **[dbt Core (`dbt-labs/dbt-core`)](https://github.com/dbt-labs/dbt-core)** [![GitHub_Stars](https://img.shields.io/github/stars/dbt-labs/dbt-core?style=social&color=white)](https://github.com/dbt-labs/dbt-core/stargazers)  
   Industry-standard open-source data transformation framework that builds version-controlled SQL/Python DAGs, automated data lineage graphs, and schema documentation.
 
-- **[PlantUML (`plantuml/plantuml`)](https://github.com/plantuml/plantuml)** [![GitHub stars](https://img.shields.io/github/stars/plantuml/plantuml?style=social&color=white)](https://github.com/plantuml/plantuml/stargazers)  
+- **[PlantUML (`plantuml/plantuml`)](https://github.com/plantuml/plantuml)** [![GitHub_Stars](https://img.shields.io/github/stars/plantuml/plantuml?style=social&color=white)](https://github.com/plantuml/plantuml/stargazers)  
   Battle-tested open-source text-to-diagram engine supporting C4-PlantUML, ArchiMate, UML sequence/component diagrams, and ER models in CI/CD documentation pipelines.
 
-- **[DataHub (`datahub-project/datahub`)](https://github.com/datahub-project/datahub)** [![GitHub stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
+- **[DataHub (`datahub-project/datahub`)](https://github.com/datahub-project/datahub)** [![GitHub_Stars](https://img.shields.io/github/stars/datahub-project/datahub?style=social&color=white)](https://github.com/datahub-project/datahub/stargazers)  
   Extensible, stream-based open-source metadata platform originally created at LinkedIn mapping cross-system data architecture, lineage graphs, ownership, and impact analysis.
 
-- **[Draw.io / diagrams.net (`jgraph/drawio`)](https://github.com/jgraph/drawio)** [![GitHub stars](https://img.shields.io/github/stars/jgraph/drawio?style=social&color=white)](https://github.com/jgraph/drawio/stargazers)  
+- **[Draw.io / diagrams.net (`jgraph/drawio`)](https://github.com/jgraph/drawio)** [![GitHub_Stars](https://img.shields.io/github/stars/jgraph/drawio?style=social&color=white)](https://github.com/jgraph/drawio/stargazers)  
   Comprehensive, self-hostable open-source visual diagramming application supporting AWS/Azure/GCP/Kubernetes stencil libraries, ERDs, ArchiMate, and offline desktop usage.
 
-- **[LikeC4 (`likec4/likec4`)](https://github.com/likec4/likec4)** [![GitHub stars](https://img.shields.io/github/stars/likec4/likec4?style=social&color=white)](https://github.com/likec4/likec4/stargazers)  
+- **[LikeC4 (`likec4/likec4`)](https://github.com/likec4/likec4)** [![GitHub_Stars](https://img.shields.io/github/stars/likec4/likec4?style=social&color=white)](https://github.com/likec4/likec4/stargazers)  
   Modern, developer-first open-source Architecture-as-Code toolkit written in TypeScript providing a clean DSL, live VS Code preview, interactive web explorer, and React component exports.
 
-- **[SchemaSpy (`schemaspy/schemaspy`)](https://github.com/schemaspy/schemaspy)** [![GitHub stars](https://img.shields.io/github/stars/schemaspy/schemaspy?style=social&color=white)](https://github.com/schemaspy/schemaspy/stargazers)  
+- **[SchemaSpy (`schemaspy/schemaspy`)](https://github.com/schemaspy/schemaspy)** [![GitHub_Stars](https://img.shields.io/github/stars/schemaspy/schemaspy?style=social&color=white)](https://github.com/schemaspy/schemaspy/stargazers)  
   Open-source Java CLI tool that introspects live relational databases and generates interactive HTML Entity-Relationship diagrams, foreign-key graphs, and anomaly reports.
 
-- **[DBML (`holistics/dbml`)](https://github.com/holistics/dbml)** [![GitHub stars](https://img.shields.io/github/stars/holistics/dbml?style=social&color=white)](https://github.com/holistics/dbml/stargazers)  
+- **[DBML (`holistics/dbml`)](https://github.com/holistics/dbml)** [![GitHub_Stars](https://img.shields.io/github/stars/holistics/dbml?style=social&color=white)](https://github.com/holistics/dbml/stargazers)  
   Open-source Database Markup Language and CLI toolkit (`@dbml/cli`) enabling data architects to define, version-control, and convert database schemas between SQL and visual ERDs.
 
-- **[OpenLineage (`OpenLineage/OpenLineage`)](https://github.com/OpenLineage/OpenLineage)** [![GitHub stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
+- **[OpenLineage (`OpenLineage/OpenLineage`)](https://github.com/OpenLineage/OpenLineage)** [![GitHub_Stars](https://img.shields.io/github/stars/OpenLineage/OpenLineage?style=social&color=white)](https://github.com/OpenLineage/OpenLineage/stargazers)  
   CNCF open-source standard and metadata specification collecting real-time lineage telemetry from Airflow, Spark, dbt, Flink, and Dagster into a unified data architecture graph.
 
-- **[Apache Atlas (`apache/atlas`)](https://github.com/apache/atlas)** [![GitHub stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
+- **[Apache Atlas (`apache/atlas`)](https://github.com/apache/atlas)** [![GitHub_Stars](https://img.shields.io/github/stars/apache/atlas?style=social&color=white)](https://github.com/apache/atlas/stargazers)  
   Scalable, extensible open-source metadata management and data governance framework for enterprise data lakes, providing classification, lineage, and security policy enforcement.
 
-- **[Archi (`archimatetool/archi`)](https://github.com/archimatetool/archi)** [![GitHub stars](https://img.shields.io/github/stars/archimatetool/archi?style=social&color=white)](https://github.com/archimatetool/archi/stargazers)  
+- **[Archi (`archimatetool/archi`)](https://github.com/archimatetool/archi)** [![GitHub_Stars](https://img.shields.io/github/stars/archimatetool/archi?style=social&color=white)](https://github.com/archimatetool/archi/stargazers)  
   Flagship open-source ArchiMate modeling toolkit for enterprise architects to create, visualize, and analyze business, application, data, and technology architecture layers with Git collaboration (`coArchi`).
 
-- **[Graphviz (`ellson/graphviz`)](https://github.com/ellson/graphviz)** [![GitHub stars](https://img.shields.io/github/stars/ellson/graphviz?style=social&color=white)](https://github.com/ellson/graphviz/stargazers)  
+- **[Graphviz (`ellson/graphviz`)](https://github.com/ellson/graphviz)** [![GitHub_Stars](https://img.shields.io/github/stars/ellson/graphviz?style=social&color=white)](https://github.com/ellson/graphviz/stargazers)  
   Foundational open-source graph visualization engine (`DOT` language) powering automated dependency graphs, lineage trees, and layout engines across architecture tools.
 
-- **[Modelio (`ModelioOpenSource/Modelio`)](https://github.com/ModelioOpenSource/Modelio)** [![GitHub stars](https://img.shields.io/github/stars/ModelioOpenSource/Modelio?style=social&color=white)](https://github.com/ModelioOpenSource/Modelio/stargazers)  
+- **[Modelio (`ModelioOpenSource/Modelio`)](https://github.com/ModelioOpenSource/Modelio)** [![GitHub_Stars](https://img.shields.io/github/stars/ModelioOpenSource/Modelio?style=social&color=white)](https://github.com/ModelioOpenSource/Modelio/stargazers)  
   Open-source modeling environment supporting UML2, BPMN2, ArchiMate, SysML, and SQL database schema modeling with XMI interoperability.
 
 ---
@@ -151,3 +151,12 @@ Contributions are welcome! Please open a Pull Request to add new enterprise data
 ## ⚠️ Disclaimer
 
 Pricing, free tier limits, and company valuations/revenues are compiled from public vendor disclosures and market intelligence estimates as of December 2026 and are subject to change.
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Enterprise-Data-Architecture&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Enterprise-Data-Architecture_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Enterprise-Data-Architecture_growth.svg">
+  </picture>
+</a>
